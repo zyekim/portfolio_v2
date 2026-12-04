@@ -193,17 +193,17 @@
             <h3 class="section-subtitle">
               B-day Archive · 생일 추억 보드
               <a
-                href="https://b-day-archive.vercel.app/"
+                href="https://b-day-archive.vercel.app/sample"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="B-day Archive 사이트 열기 (새 창)"
+                aria-label="B-day Archive 공개 샘플 열기 (새 창)"
                 style="display: inline-block; vertical-align: middle"
                 ><img style="width: 20px; margin-left: 4px" src="@/assets/images/link.png" alt=""
               /></a>
             </h3>
             <p class="project-summary">
               친구 이름으로 추억 보드를 열고, 함께 찍은 사진과 생일 축하 쪽지를 남기는 스크랩북
-              웹앱입니다.
+              웹앱입니다. 공개 샘플에서 개인 사진 없이 주요 기능을 체험할 수 있습니다.
             </p>
             <ul class="skill-chips" aria-label="사용 기술">
               <li
