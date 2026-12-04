@@ -190,30 +190,61 @@
         <h2 class="section-title">개인 작업물</h2>
         <div class="desc-wrap">
           <div class="desc-wrap__content">
-            <h4 class="section-subtitle">
-              TodoList
+            <h3 class="section-subtitle">
+              B-day Archive · 생일 추억 보드
               <a
-                href="https://daily-todolist-zyekim.netlify.app/"
+                href="https://b-day-archive.vercel.app/"
                 target="_blank"
+                rel="noopener noreferrer"
+                aria-label="B-day Archive 사이트 열기 (새 창)"
                 style="display: inline-block; vertical-align: middle"
-                ><img
-                  style="width: 20px; margin-left: 4px"
-                  src="@/assets/images/link.png"
-                  alt="링크아이콘"
+                ><img style="width: 20px; margin-left: 4px" src="@/assets/images/link.png" alt=""
               /></a>
-            </h4>
-            <p class="section-caption">(VUE)</p>
-            <ul class="details">
-              <li class="details__item">vue lifecycle 활용한 'CRUD' 구현</li>
-              <li class="details__item">로컬 저장소를 활용한 할 일 데이터 추가·삭제</li>
-              <li class="details__item">UUID 기반 항목 식별 및 Vuex 상태 관리</li>
-              <li class="details__item">전체, 완료, 미완료로 상태를 구분해 sort 가능</li>
-              <li class="details__item">텍스트 수정시 수정된 최종날짜 추가</li>
-              <li class="details__item">UI/UX 디자인</li>
+            </h3>
+            <p class="project-summary">
+              친구 이름으로 추억 보드를 열고, 함께 찍은 사진과 생일 축하 쪽지를 남기는 스크랩북
+              웹앱입니다.
+            </p>
+            <ul class="skill-chips" aria-label="사용 기술">
+              <li
+                class="skill-chips__item"
+                v-for="skill in [
+                  'Next.js',
+                  'React',
+                  'TypeScript',
+                  'Tailwind CSS',
+                  'Supabase',
+                  'Vercel',
+                ]"
+                :key="skill"
+              >
+                {{ skill }}
+              </li>
             </ul>
-          </div>
-          <div class="desc-wrap__right-content">
-            <img src="@/assets/images/project/vue_todo.png" alt="vue todo list" />
+            <ul class="details">
+              <li class="details__item">
+                <b>추억을 담는 UI:</b> 코르크보드·폴라로이드·네컷 사진 구성을 반응형 화면으로 구현
+              </li>
+              <li class="details__item">
+                <b>사진·방명록 연동:</b> Supabase Postgres·Storage로 이름별 보드, 사진 업로드,
+                좋아요, 쪽지 기능 구성
+              </li>
+              <li class="details__item">
+                <b>관리자 기능:</b> 서버 액션으로 보드·사진·태그를 관리하고 서버 전용 권한과 공개
+                클라이언트 역할 분리
+              </li>
+              <li class="details__item">
+                <b>저장 후 화면 갱신:</b> 새 사진·쪽지가 반영될 때까지 제출 상태를 유지하고 서버
+                조회 캐시 재사용을 방지
+              </li>
+            </ul>
+            <a
+              class="action-link"
+              href="https://github.com/zyekim/B-day-archive"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GitHub 코드 보기 ↗</a
+            >
           </div>
         </div>
         <div class="desc-wrap">
@@ -248,7 +279,8 @@ interface LinkItem {
   href: string
 }
 
-const resumeUrl = 'https://dark-coneflower-275.notion.site/ZYEKIM-CODE-e4b2c4cd4dbf4280b4cffee22669a8cf'
+const resumeUrl =
+  'https://dark-coneflower-275.notion.site/ZYEKIM-CODE-e4b2c4cd4dbf4280b4cffee22669a8cf'
 const links: LinkItem[] = [
   { name: 'GitHub', src: githubImg, href: 'https://github.com/zyekim' },
   { name: 'Blog', src: velogImg, href: 'https://velog.io/@k_jihye92/posts' },
