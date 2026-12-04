@@ -9,6 +9,11 @@ import PubResumeView from '@/views/PubResumeView.vue'
 const router = createRouter({
   // GitHub Pages 정적 호스팅 유지를 위해 해시 라우팅 사용
   history: createWebHashHistory(),
+  scrollBehavior(to, _from, savedPosition) {
+    if (savedPosition) return savedPosition
+    if (to.hash) return { el: to.hash, top: 76, behavior: 'smooth' }
+    return { top: 0 }
+  },
   routes: [
     {
       path: '/',

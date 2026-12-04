@@ -6,4 +6,12 @@ export interface Project {
   skills: string[]
   desc: string[]
   imgsrc?: string
+  featured?: boolean
+  summary?: string
+  role?: string
+  caseStudy?: {
+    problem: string
+    solution: string
+    result: string
+  }
 }
